@@ -5,7 +5,7 @@ import time
 
 start_time = time.perf_counter()
 
-with open(r"D:\GitHub\Advent-Of-Code\2026\Day 3\input.txt") as f:
+with open(r"input.txt") as f:
   lines = [list(x) for x in f.read().splitlines()]
 
 ## Part 1
