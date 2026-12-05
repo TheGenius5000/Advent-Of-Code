@@ -4,7 +4,7 @@ import itertools
 import operator
 
 ## Day 5 - Rhythmic Factory 
-## Average runtime: ~0.025 seconds
+## Average runtime: ~0.016 seconds
 
 start_time = time.perf_counter()
 
@@ -77,7 +77,7 @@ while len(numbers_to_do) > 0:
   current_number = numbers_to_do.pop()
   for button in buttons:
     new_number = button(current_number)
-    if any([new_number in numbers_to_do, new_number in answer_set, new_number >= 10000]): continue
+    if new_number in answer_set or new_number >= 10000: continue
     numbers_to_do.add(new_number)
     answer_set.add(new_number)
 
