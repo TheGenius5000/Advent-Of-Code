@@ -2,7 +2,7 @@ import time
 import numpy as np
 
 ## Day 7 - Lava Flows
-## Average runtime: ~0.033 seconds
+## Average runtime: ~0.33 seconds
 
 start_time = time.perf_counter()
 
