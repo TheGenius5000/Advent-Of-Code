@@ -6,7 +6,7 @@ import itertools
 
 start_time = time.perf_counter()
 
-with open(r"D:\GitHub\Advent-Of-Code\2026\Day 6\input.txt") as f:
+with open(r"input.txt") as f:
   lines = f.read().splitlines()
 
 ## Part 1
