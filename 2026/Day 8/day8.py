@@ -21,23 +21,11 @@ seed_list = list(seed) + [None]*(password_length+password_start)
 
 n = 0
 write_index = len(seed)
-# while True:
-#   for ch in reversed(seed_list[n:n+n+1]):
-#     try:
-#       seed_list[write_index] = ch
-#     except IndexError:
-#       break
-#     write_index += 1
-#   n+=1
-#   print("".join(seed_list[:write_index]))
-#   if seed_list[password_start+password_length] is not None: break
-
-#print("".join(seed_list[password_start-1:password_start+password_length-1]))
 
 ## Part 2
 # Problem: Find the password when the password start is at 100000000000000 extra.
 
-# Solution: We may need to create a new algorithm that reuses space instead.
+# Solution: We may need to create a new algorithm that derives the character from the original seed instead.
 
 def sum_consec_numbers(n):
   return (n**2 + n) // 2
