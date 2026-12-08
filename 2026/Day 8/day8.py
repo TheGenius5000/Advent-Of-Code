@@ -6,7 +6,7 @@ import math
 
 start_time = time.perf_counter()
 
-with open(r"D:\GitHub\Advent-Of-Code\2026\Day 8\input.txt") as f:
+with open(r"input.txt") as f:
   lines = f.read().splitlines()
 
 ## Part 1
@@ -34,8 +34,7 @@ def do_password(password_start, password_length):
     while index > len(seed):
       index -= len(seed)
       #index = int(math.ceil(nth_f := (-1+math.sqrt(1-4*2*(-index)))/2) + (sum_consec_numbers(math.ceil(nth_f)) - index))
-      k = (-1+math.isqrt(1+4*2*index))//2
-      if sum_consec_numbers(k) < index: k += 1
+      if sum_consec_numbers(k := (-1+math.isqrt(1+4*2*index))//2) < index: k += 1
       k += sum_consec_numbers(k) - index
       index = k 
     password.append(seed[index-1])
