@@ -2,7 +2,7 @@ import time
 import itertools
 
 ## Day 6 - Obscured Airfield
-## Average runtime: ~
+## Average runtime: ~1.08 seconds (more for working out)
 
 start_time = time.perf_counter()
 
