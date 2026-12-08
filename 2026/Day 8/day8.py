@@ -17,10 +17,6 @@ with open(r"input.txt") as f:
 password_start = int(lines[1].split(":")[1].strip())
 password_length = int(lines[2].split(":")[1].strip())
 seed = lines[0].split(":")[1].strip() 
-seed_list = list(seed) + [None]*(password_length+password_start)
-
-n = 0
-write_index = len(seed)
 
 ## Part 2
 # Problem: Find the password when the password start is at 100000000000000 extra.
